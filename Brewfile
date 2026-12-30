@@ -9,16 +9,10 @@ brew "asciidoctor"
 brew "aspell"
 # Library for command-line editing
 brew "readline"
-# Implementation of the Chez Scheme language
-brew "chezscheme"
-# Create and run Linux containers using lightweight virtual machines
-brew "container"
 # Load/unload environment variables based on $PWD
 brew "direnv"
 # Convert text between DOS, UNIX, and Mac formats
 brew "dos2unix"
-# More intuitive version of du in rust
-brew "dust"
 # Command-line tool to interact with exercism.io
 brew "exercism"
 # Simple, fast and user-friendly alternative to find
@@ -31,8 +25,6 @@ brew "fzf"
 brew "gh"
 # Distributed revision control system
 brew "git"
-# Syntax-highlighting pager for git and diff output
-brew "git-delta"
 # Render markdown on the CLI
 brew "glow"
 # Passphrase entry dialog utilizing the Assuan protocol
@@ -45,8 +37,6 @@ brew "htop"
 brew "imagemagick"
 # Lightweight and flexible command-line JSON processor
 brew "jq"
-# Handy way to save and run project-specific commands
-brew "just"
 # Simple terminal UI for git commands
 brew "lazygit"
 # Music engraving system
@@ -71,16 +61,10 @@ brew "pandoc"
 brew "pinentry-mac"
 # Execute binaries from Python packages in isolated environments
 brew "pipx"
-# Code formatter for JavaScript, CSS, JSON, GraphQL, Markdown, YAML
-brew "prettier"
-# Modern replacement for ps written in Rust
-brew "procs"
 # Search tool like grep and The Silver Searcher
 brew "ripgrep"
 # Readline wrapper: adds readline support to tools that lack it
 brew "rlwrap"
-# Intuitive find & replace CLI
-brew "sd"
 # Easily detect and prevent bugs and anti-patterns in your codebase
 brew "semgrep"
 # Cross-shell prompt for astronauts
@@ -103,8 +87,6 @@ brew "uv"
 brew "watchexec"
 # Internet file retriever
 brew "wget"
-# Friendly and fast tool for sending HTTP requests
-brew "xh"
 # Additional completion definitions for zsh
 brew "zsh-completions"
 # Voice and text chat software
@@ -143,14 +125,10 @@ cask "mactex"
 cask "obsidian"
 # Scientific and technical publishing system built on Pandoc
 cask "quarto"
-# Modern programming language in the Lisp/Scheme family
-cask "racket"
 # Team communication and collaboration software
 cask "slack"
 # Music streaming service
 cask "spotify"
-# Virtual machines UI using QEMU
-cask "utm"
 # Video communication and virtual meeting platform
 cask "zoom"
 # Desktop client for the Zulip team chat platform
