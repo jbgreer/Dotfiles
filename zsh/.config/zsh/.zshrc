@@ -32,9 +32,6 @@ fi
 # starship
 [[ -f $HOMEBREW_PREFIX/bin/starship ]] && eval "$(starship init zsh)"
 
-# JAVA_HOME for Clojure / Sci cloj Noj v2 setup
-export JAVA_HOME=$(brew --prefix openjdk)/libexec/openjdk.jdk/Contents/Home
-
 # RUST 
 [ -d $HOME/.cargo ] && path+=$HOME/.cargo/bin
 
@@ -48,13 +45,7 @@ export JAVA_HOME=$(brew --prefix openjdk)/libexec/openjdk.jdk/Contents/Home
 typeset -U path cdpath fpath manpath
 
 # Aliases
-alias -- eza='eza --git'
 alias -- l='ls -al'
-alias -- la='eza -a'
-alias -- ll='eza -l'
-alias -- lla='eza -la'
-alias -- ls=eza
-alias -- lt='eza --tree'
 alias -- vim="nvim"
 alias -- e="emacsclient -c -a emacs"
 
